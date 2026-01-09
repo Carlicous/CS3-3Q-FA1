@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CS3 3Q FA1</title>
+</head>
+<body>
+<!--This greets the user to the simple calculator page-->
+<h2>Welcome to my simple calculator page!</h2>
+
+<!--This creates paragraphs with ids that will later be used in innerHTML-->
+<p id="numbers"></p>
+<p id="sums"></p>
+<p id="difference"></p>
+<p id="product"></p>
+<p id="quotient"></p>
+<p id="remainder"></p>
+
+<script>
+// Asks the User for Two Numbers
+let num1 = Number(prompt("Enter the first number:"));
+let num2 = Number(prompt("Enter the second number:"));
+
+// This does the following operations and assigns it to the variables on the left
+let sum = num1 + num2;
+let diff = num1 - num2;
+let prod = num1 * num2;
+let quot = num1 / num2;
+let rem = num1 % num2;
+
+// Display results with the help of document.write
+// Display the numbers
+document.write("Numbers: " +  num1 + " and " + num2);
+document.write("<br>");
+
+// Display the sum
+document.write("Sum: " + sum );
+document.write("<br>");
+
+// Display the difference
+document.write("Difference: " + diff);
+document.write("<br>");
+
+// Display the product
+document.write("Product: " + prod);
+document.write("<br>");
+
+// Display the quotient
+document.write("Quotient: " + quot);
+document.write("<br>");
+
+// Display the remainder
+document.write("Remainder: " + rem);
+document.write("<br>");
+
+
+// Display results with the help of innerHTML
+// Display the numbers
+document.getElementById("numbers").innerHTML = 
+    "Numbers: " + num1 + " and " + num2 + "<br>";
+
+// Display the sum
+document.getElementById("sums").innerHTML =
+    "Sum: " + sum + "<br>";
+
+// Display the difference
+document.getElementById("difference").innerHTML =
+    "Difference: " + diff + "<br>";
+
+// Display the product
+document.getElementById("product").innerHTML =
+    "Product: " + prod + "<br>";
+
+// Display the quotient
+document.getElementById("quotient").innerHTML =
+    "Quotient: " + quot + "<br>";
+
+// Display the remainder
+document.getElementById("remainder").innerHTML =
+    "Remainder: " + rem + "<br>";
+</script>
+</body>
+</html>
